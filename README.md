@@ -8,7 +8,7 @@ dans VS Code et à continuer avec Claude Code.
 ```
 index.html               → page d'accueil
 presentation.html        → diaporama (type "site diaporama")
-equipe.html              → 15 membres fondateurs + fiches de poste
+equipe.html              → 14 membres fondateurs + fiches de poste
 assets/css/style.css     → tout le design (design system, couleurs, typo)
 assets/js/data.js        → CONTENU : membres, fiches de poste, piliers,
                             valeurs, verrous juridiques, feuille de route,

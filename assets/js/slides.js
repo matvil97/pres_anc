@@ -12,12 +12,12 @@ const SLIDES = [
     title: "AFRIKA NEXUS COVENANT",
     subtitle: "Alliance Stratégique des Talents Africains et des Opportunités Mondiales",
     motto: "Distinguer l'excellence authentique pour bâtir des alliances justes",
-    meta: "Version consolidée — 15 membres fondateurs · Zoom Business ENVOL",
+    meta: "Version consolidée — 14 membres fondateurs · Zoom Business ENVOL",
   },
   {
     type: "table",
     eyebrow: "Composition",
-    title: "15 membres fondateurs",
+    title: "14 membres fondateurs",
     kind: "members",
   },
   {
@@ -51,7 +51,7 @@ const SLIDES = [
     type: "content",
     point: "02",
     eyebrow: "Point 02 · Christine COULMY · 20 min max",
-    title: "Tour de table des 15 membres fondateurs",
+    title: "Tour de table des 14 membres fondateurs",
     lead: "Chaque membre fondateur se présente brièvement avant d'entrer dans le cœur de la Vision.",
     list: [
       "Nom et fonction au sein d'ANC",
@@ -154,12 +154,11 @@ const SLIDES = [
   {
     type: "content",
     point: "06",
-    eyebrow: "Point 06 · Dr Paterne ZINSOU · 16-18 min",
+    eyebrow: "Point 06 · À confirmer · 16-18 min",
     title: "Le Comité de Discernement et d'Alliance — CDA",
     lead: "« Au regard du référentiel applicable et des éléments disponibles, quel niveau de confiance ANC peut-elle raisonnablement établir ? » Le CDA ne juge jamais la valeur humaine d'une personne.",
     list: [
-      "Dr Paterne ZINSOU — Membre du CDA",
-      "Mme Esther LE GOLF — Membre spirituel du CDA",
+      "Mme Esther LE GOFF — Membre spirituel du CDA",
       "Mme Salamata Magloire OUANGO — Analyste de l'Excellence",
       "Mlle Maéva Georgia GOMEZ — Analyste de l'Excellence",
       "Aucun membre ne décide seul — plus la décision engage la confiance, plus la collégialité doit être forte",
@@ -177,7 +176,7 @@ const SLIDES = [
       "Documentation — les décisions importantes laissent une trace",
       "Proposition ≠ décision — une idée n'est pas une décision tant que l'instance compétente ne l'a pas arrêtée",
     ],
-    cta: { label: "Voir les 15 fonctions en détail", href: "equipe.html" },
+    cta: { label: "Voir les 14 fonctions en détail", href: "equipe.html" },
   },
   {
     type: "values",
