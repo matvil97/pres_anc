@@ -176,7 +176,7 @@ const SLIDES = [
       "Documentation — les décisions importantes laissent une trace",
       "Proposition ≠ décision — une idée n'est pas une décision tant que l'instance compétente ne l'a pas arrêtée",
     ],
-    cta: { label: "Voir les 14 fonctions en détail", href: "equipe.html" },
+    cta: { label: "Voir les 14 membres et leurs fonctions", href: "equipe.html" },
   },
   {
     type: "values",
